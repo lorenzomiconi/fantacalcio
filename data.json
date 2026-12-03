@@ -496,9 +496,8 @@
                 "squadra": "LAZIO",
                 "mv": 6.5,
                 "fm": 7.1,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
-                "nota": "Lesione al flessore. Probabilmente non riuscirà a recuperare; tempi di recupero da definire.",
                 "squalificato": false,
                 "gol": 1,
                 "assist": 3,
@@ -1391,14 +1390,15 @@
                 "squadra": "ATALANTA",
                 "mv": 6.27,
                 "fm": 8.23,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 7,
                 "assist": 2,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Il calciatore Nikola Krstović, in seguito all'infortunio rimediato durante Lecce-Atalanta, si è sottoposto a esami strumentali che hanno evidenziato una frattura composta delle ossa nasali. Tempi di recupero da definire."
             },
             {
                 "name": "PELLEGRINO",
@@ -2521,14 +2521,15 @@
                 "squadra": "NAPOLI",
                 "mv": 6.19,
                 "fm": 6.19,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Lesione distrattiva di medio grado del bicipite femorale sinistro. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             }
         ]
     },
@@ -2855,14 +2856,15 @@
                 "squadra": "PARMA",
                 "mv": 6.08,
                 "fm": 6.69,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 2,
                 "assist": 0,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Lussazione acromion claveare della spalla destra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "SIMEONE",
@@ -3031,28 +3033,30 @@
                 "squadra": "CAGLIARI",
                 "mv": 5.75,
                 "fm": 5.75,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Fastidio muscolare al quadricipite. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "OSTIGARD",
                 "squadra": "GENOA",
                 "mv": 6.15,
                 "fm": 5.98,
-                "infortunato": false,
-                "diffidato": true,
+                "infortunato": true,
+                "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 4,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Problema di salute con necessità di una procedura terapeutica mininvasiva. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             }
         ],
         "cen": [
@@ -3321,14 +3325,15 @@
                 "squadra": "MILAN",
                 "mv": 5.85,
                 "fm": 5.45,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Peritendinite alla gamba destra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "CAMBIASO",
