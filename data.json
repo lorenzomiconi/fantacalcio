@@ -1957,14 +1957,15 @@
                 "squadra": "INTER",
                 "mv": 5.94,
                 "fm": 6.28,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 1,
                 "assist": 0,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Bisseck è risulta indisponibile. Tempi di recupero da definire."
             }
         ],
         "cen": [
@@ -2158,14 +2159,15 @@
                 "squadra": "FROSINONE",
                 "mv": 6.62,
                 "fm": 7.54,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 3,
                 "assist": 4,
                 "gialli": 2,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Kvernadze è risulta indisponibile. Tempi di recupero da definire."
             }
         ]
     },
@@ -2540,15 +2542,14 @@
                 "squadra": "ATALANTA",
                 "mv": 6.45,
                 "fm": 5.0,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 1,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 1,
-                "nota": "Intervento chirurgico in artroscopia per la pulizia meniscale del ginocchio sinistro. Tempi di recupero da definire."
+                "rigori_parati": 1
             },
             {
                 "name": "MURIC",
@@ -2655,14 +2656,15 @@
                 "squadra": "LECCE",
                 "mv": 5.77,
                 "fm": 6.27,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 2,
                 "assist": 0,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Gabriel è risulta indisponibile. Tempi di recupero da definire."
             },
             {
                 "name": "VOJVODA",
@@ -3325,15 +3327,14 @@
                 "squadra": "MILAN",
                 "mv": 5.85,
                 "fm": 5.45,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Peritendinite alla gamba destra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
+                "rigori_parati": 0
             },
             {
                 "name": "CAMBIASO",
