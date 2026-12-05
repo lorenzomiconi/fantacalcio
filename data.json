@@ -33,7 +33,7 @@
                 "name": "SKORUPSKI",
                 "squadra": "BOLOGNA",
                 "mv": 6.31,
-                "fm": 5.48,
+                "fm": 5.73,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 0,
@@ -497,14 +497,15 @@
                 "squadra": "LAZIO",
                 "mv": 6.5,
                 "fm": 7.1,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 1,
                 "assist": 3,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Tavares è risulta indisponibile. Tempi di recupero da definire."
             },
             {
                 "name": "VALLE",
@@ -1176,14 +1177,15 @@
                 "squadra": "MILAN",
                 "mv": 6.41,
                 "fm": 6.59,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 1,
                 "assist": 0,
                 "gialli": 2,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Infiammazione al tendine rotuleo. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "KRISTENSEN",
@@ -2074,14 +2076,15 @@
                 "squadra": "LAZIO",
                 "mv": 6.52,
                 "fm": 7.1,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 2,
                 "assist": 1,
                 "gialli": 2,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Taylor è risulta indisponibile. Tempi di recupero da definire."
             }
         ],
         "att": [
@@ -2496,14 +2499,15 @@
                 "squadra": "NAPOLI",
                 "mv": 6.0,
                 "fm": 6.6,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 1,
                 "assist": 0,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Elongazione del bicipite femorale della coscia destra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "ROBINSON",
@@ -2543,14 +2547,15 @@
                 "squadra": "ATALANTA",
                 "mv": 6.45,
                 "fm": 5.0,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 1,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 1
+                "rigori_parati": 1,
+                "nota": "Intervento chirurgico in artroscopia per la pulizia meniscale del ginocchio sinistro. Tempi di recupero da definire."
             },
             {
                 "name": "MURIC",
@@ -3095,14 +3100,15 @@
                 "squadra": "NAPOLI",
                 "mv": 6.31,
                 "fm": 7.15,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 4,
                 "assist": 1,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Affaticamento muscolare. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "KARLSTROM",
@@ -3236,7 +3242,7 @@
                 "name": "MALEN",
                 "squadra": "ROMA",
                 "mv": 6.71,
-                "fm": 9.79,
+                "fm": 9.56,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
