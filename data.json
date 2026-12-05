@@ -32,8 +32,8 @@
             {
                 "name": "SKORUPSKI",
                 "squadra": "BOLOGNA",
-                "mv": 6.18,
-                "fm": 5.27,
+                "mv": 6.31,
+                "fm": 5.48,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 0,
@@ -118,8 +118,8 @@
             {
                 "name": "ZORTEA",
                 "squadra": "BOLOGNA",
-                "mv": 5.89,
-                "fm": 6.16,
+                "mv": 5.88,
+                "fm": 6.13,
                 "gol": 0,
                 "assist": 1,
                 "gialli": 1,
@@ -168,16 +168,17 @@
                 "assist": 1,
                 "gialli": 0,
                 "rossi": 0,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Akinsanmiro è risulta indisponibile."
             },
             {
                 "name": "BERNARDESCHI",
                 "squadra": "BOLOGNA",
-                "mv": 6.38,
-                "fm": 7.0,
+                "mv": 6.37,
+                "fm": 6.94,
                 "gol": 3,
                 "assist": 0,
                 "gialli": 2,
@@ -438,8 +439,8 @@
             {
                 "name": "MANCINI",
                 "squadra": "ROMA",
-                "mv": 6.22,
-                "fm": 6.33,
+                "mv": 6.13,
+                "fm": 6.18,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -452,8 +453,8 @@
             {
                 "name": "MIRANDA",
                 "squadra": "BOLOGNA",
-                "mv": 6.35,
-                "fm": 6.8,
+                "mv": 6.3,
+                "fm": 6.7,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -652,8 +653,8 @@
             {
                 "name": "CASTRO",
                 "squadra": "ROMA",
-                "mv": 6.19,
-                "fm": 6.97,
+                "mv": 6.1,
+                "fm": 6.8,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -885,8 +886,8 @@
             {
                 "name": "CAMBIAGHI",
                 "squadra": "BOLOGNA",
-                "mv": 6.17,
-                "fm": 6.37,
+                "mv": 6.23,
+                "fm": 6.41,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1055,8 +1056,8 @@
             {
                 "name": "PICCOLI",
                 "squadra": "BOLOGNA",
-                "mv": 5.69,
-                "fm": 6.03,
+                "mv": 5.7,
+                "fm": 6.0,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1390,15 +1391,14 @@
                 "squadra": "ATALANTA",
                 "mv": 6.27,
                 "fm": 8.23,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 7,
                 "assist": 2,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Il calciatore Nikola Krstović, in seguito all'infortunio rimediato durante Lecce-Atalanta, si è sottoposto a esami strumentali che hanno evidenziato una frattura composta delle ossa nasali. Tempi di recupero da definire."
+                "rigori_parati": 0
             },
             {
                 "name": "PELLEGRINO",
@@ -1477,8 +1477,8 @@
             {
                 "name": "SVILAR",
                 "squadra": "ROMA",
-                "mv": 6.36,
-                "fm": 5.79,
+                "mv": 6.34,
+                "fm": 5.72,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1563,8 +1563,8 @@
             {
                 "name": "N'DIKA",
                 "squadra": "ROMA",
-                "mv": 6.18,
-                "fm": 6.41,
+                "mv": 6.17,
+                "fm": 6.38,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1592,8 +1592,8 @@
             {
                 "name": "THEATE",
                 "squadra": "BOLOGNA",
-                "mv": 6.1,
-                "fm": 6.35,
+                "mv": 6.11,
+                "fm": 6.34,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1741,14 +1741,15 @@
                 "squadra": "UDINESE",
                 "mv": 5.78,
                 "fm": 5.93,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 2,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Lesione al bicipite femorale destro. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "DE KATELAERE",
@@ -1781,8 +1782,8 @@
             {
                 "name": "SOULE'",
                 "squadra": "ROMA",
-                "mv": 6.75,
-                "fm": 8.06,
+                "mv": 6.71,
+                "fm": 7.89,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1913,8 +1914,8 @@
             {
                 "name": "MOLINA",
                 "squadra": "ROMA",
-                "mv": 6.18,
-                "fm": 6.38,
+                "mv": 6.14,
+                "fm": 6.32,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1965,7 +1966,7 @@
                 "gialli": 0,
                 "rossi": 0,
                 "rigori_parati": 0,
-                "nota": "Bisseck è risulta indisponibile. Tempi di recupero da definire."
+                "nota": "Problema alla caviglia. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             }
         ],
         "cen": [
@@ -2043,8 +2044,8 @@
             {
                 "name": "ORSOLINI",
                 "squadra": "BOLOGNA",
-                "mv": 6.04,
-                "fm": 6.89,
+                "mv": 5.97,
+                "fm": 6.72,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2167,7 +2168,7 @@
                 "gialli": 2,
                 "rossi": 0,
                 "rigori_parati": 0,
-                "nota": "Kvernadze è risulta indisponibile. Tempi di recupero da definire."
+                "nota": "Risentimento del muscolo peroneo lungo di sinistra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             }
         ]
     },
@@ -2290,8 +2291,8 @@
             {
                 "name": "LULLI",
                 "squadra": "ROMA",
-                "mv": 6.71,
-                "fm": 7.86,
+                "mv": 6.66,
+                "fm": 7.66,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2391,8 +2392,8 @@
             {
                 "name": "MORA",
                 "squadra": "ROMA",
-                "mv": 6.73,
-                "fm": 8.33,
+                "mv": 6.61,
+                "fm": 8.07,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2858,15 +2859,14 @@
                 "squadra": "PARMA",
                 "mv": 6.08,
                 "fm": 6.69,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 2,
                 "assist": 0,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Lussazione acromion claveare della spalla destra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
+                "rigori_parati": 0
             },
             {
                 "name": "SIMEONE",
@@ -3019,8 +3019,8 @@
             {
                 "name": "HEHHEM",
                 "squadra": "BOLOGNA",
-                "mv": 5.82,
-                "fm": 5.61,
+                "mv": 5.91,
+                "fm": 5.72,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -3235,8 +3235,8 @@
             {
                 "name": "MALEN",
                 "squadra": "ROMA",
-                "mv": 6.83,
-                "fm": 10.21,
+                "mv": 6.71,
+                "fm": 9.79,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -3311,8 +3311,8 @@
             {
                 "name": "BALERDI",
                 "squadra": "ROMA",
-                "mv": 6.56,
-                "fm": 7.11,
+                "mv": 6.48,
+                "fm": 6.93,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -3439,8 +3439,8 @@
             {
                 "name": "CRISTANTE",
                 "squadra": "ROMA",
-                "mv": 6.41,
-                "fm": 6.68,
+                "mv": 6.33,
+                "fm": 6.58,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -3509,8 +3509,8 @@
             {
                 "name": "POBEGA",
                 "squadra": "BOLOGNA",
-                "mv": 6.29,
-                "fm": 6.67,
+                "mv": 6.38,
+                "fm": 6.92,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -3539,8 +3539,8 @@
             {
                 "name": "DYBALA",
                 "squadra": "ROMA",
-                "mv": 6.59,
-                "fm": 7.09,
+                "mv": 6.42,
+                "fm": 6.86,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
