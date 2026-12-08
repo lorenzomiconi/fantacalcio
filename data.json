@@ -168,11 +168,10 @@
                 "assist": 1,
                 "gialli": 0,
                 "rossi": 0,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
-                "rigori_parati": 0,
-                "nota": "Akinsanmiro è risulta indisponibile."
+                "rigori_parati": 0
             },
             {
                 "name": "BERNARDESCHI",
@@ -197,11 +196,10 @@
                 "assist": 1,
                 "gialli": 0,
                 "rossi": 0,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
-                "rigori_parati": 0,
-                "nota": "Elongazione al bicipite femorale della coscia sinistra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
+                "rigori_parati": 0
             },
             {
                 "name": "ANGUISSA",
@@ -262,8 +260,8 @@
             {
                 "name": "WINKS",
                 "squadra": "CAGLIARI",
-                "mv": 6.03,
-                "fm": 5.97,
+                "mv": 5.98,
+                "fm": 5.93,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 1,
@@ -497,15 +495,14 @@
                 "squadra": "LAZIO",
                 "mv": 6.5,
                 "fm": 7.1,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 1,
                 "assist": 3,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Tavares è risulta indisponibile. Tempi di recupero da definire."
+                "rigori_parati": 0
             },
             {
                 "name": "VALLE",
@@ -610,8 +607,8 @@
             {
                 "name": "ROMANO",
                 "squadra": "CAGLIARI",
-                "mv": 6.29,
-                "fm": 6.52,
+                "mv": 6.27,
+                "fm": 6.45,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -697,8 +694,8 @@
             {
                 "name": "LAURIENTE'",
                 "squadra": "SASSUOLO",
-                "mv": 6.1,
-                "fm": 6.6,
+                "mv": 6.05,
+                "fm": 6.48,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -757,8 +754,8 @@
             {
                 "name": "STANKOVIC",
                 "squadra": "VENEZIA",
-                "mv": 6.21,
-                "fm": 4.52,
+                "mv": 6.2,
+                "fm": 4.55,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -803,20 +800,21 @@
                 "squadra": "INTER",
                 "mv": 6.29,
                 "fm": 6.79,
-                "infortunato": false,
-                "diffidato": true,
+                "infortunato": true,
+                "diffidato": false,
                 "squalificato": false,
                 "gol": 2,
                 "assist": 2,
                 "gialli": 2,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Lieve risentimento al soleo della gamba destra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "HAINAUT",
                 "squadra": "VENEZIA",
-                "mv": 6.1,
-                "fm": 6.67,
+                "mv": 6.21,
+                "fm": 6.79,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -829,8 +827,8 @@
             {
                 "name": "JIMENEZ",
                 "squadra": "FIORENTINA",
-                "mv": 6.0,
-                "fm": 6.63,
+                "mv": 6.06,
+                "fm": 6.71,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -873,14 +871,15 @@
                 "squadra": "ROMA",
                 "mv": 6.32,
                 "fm": 6.86,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 3,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Lesione di grado intermedio del muscolo adduttore lungo della coscia sinistra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             }
         ],
         "cen": [
@@ -929,8 +928,8 @@
             {
                 "name": "FAZZINI",
                 "squadra": "CAGLIARI",
-                "mv": 5.69,
-                "fm": 5.63,
+                "mv": 5.67,
+                "fm": 5.61,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1001,8 +1000,8 @@
             {
                 "name": "BETO",
                 "squadra": "FIORENTINA",
-                "mv": 5.8,
-                "fm": 5.8,
+                "mv": 5.83,
+                "fm": 6.0,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1177,15 +1176,14 @@
                 "squadra": "MILAN",
                 "mv": 6.41,
                 "fm": 6.59,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 1,
                 "assist": 0,
                 "gialli": 2,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Infiammazione al tendine rotuleo. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
+                "rigori_parati": 0
             },
             {
                 "name": "KRISTENSEN",
@@ -1276,8 +1274,8 @@
             {
                 "name": "GONCALVES",
                 "squadra": "FIORENTINA",
-                "mv": 5.96,
-                "fm": 6.29,
+                "mv": 5.89,
+                "fm": 6.11,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1347,8 +1345,8 @@
             {
                 "name": "THORSTVEDT",
                 "squadra": "SASSUOLO",
-                "mv": 5.8,
-                "fm": 5.89,
+                "mv": 5.79,
+                "fm": 5.88,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1405,8 +1403,8 @@
             {
                 "name": "PELLEGRINO",
                 "squadra": "FIORENTINA",
-                "mv": 5.92,
-                "fm": 6.77,
+                "mv": 6.07,
+                "fm": 7.29,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1433,8 +1431,8 @@
             {
                 "name": "YEBOAH",
                 "squadra": "VENEZIA",
-                "mv": 6.0,
-                "fm": 6.0,
+                "mv": 6.05,
+                "fm": 6.05,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1511,14 +1509,15 @@
                 "squadra": "TORINO",
                 "mv": 6.23,
                 "fm": 6.68,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 1,
                 "assist": 3,
                 "gialli": 2,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Belghali, dunque. Tempi di recupero da definire."
             },
             {
                 "name": "COUTO",
@@ -1610,8 +1609,8 @@
             {
                 "name": "BAKOLA",
                 "squadra": "SASSLUOLO",
-                "mv": 5.83,
-                "fm": 6.03,
+                "mv": 5.84,
+                "fm": 6.02,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1628,12 +1627,13 @@
                 "fm": 6.34,
                 "infortunato": false,
                 "diffidato": false,
-                "squalificato": false,
+                "squalificato": true,
                 "gol": 1,
                 "assist": 2,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Squalificato"
             },
             {
                 "name": "FRATTESI",
@@ -1844,8 +1844,8 @@
             {
                 "name": "DE GEA",
                 "squadra": "FIORENTINA",
-                "mv": 6.0,
-                "fm": 3.73,
+                "mv": 6.02,
+                "fm": 3.84,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1944,8 +1944,8 @@
             {
                 "name": "RODRIGUEZ",
                 "squadra": "CAGLIARI",
-                "mv": 5.85,
-                "fm": 5.73,
+                "mv": 5.82,
+                "fm": 5.71,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1960,15 +1960,14 @@
                 "squadra": "INTER",
                 "mv": 5.94,
                 "fm": 6.28,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 1,
                 "assist": 0,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Problema alla caviglia. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
+                "rigori_parati": 0
             }
         ],
         "cen": [
@@ -2032,8 +2031,8 @@
             {
                 "name": "MATIC",
                 "squadra": "SASSUOLO",
-                "mv": 6.19,
-                "fm": 6.27,
+                "mv": 6.17,
+                "fm": 6.25,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2076,15 +2075,14 @@
                 "squadra": "LAZIO",
                 "mv": 6.52,
                 "fm": 7.1,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 2,
                 "assist": 1,
                 "gialli": 2,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Taylor è risulta indisponibile. Tempi di recupero da definire."
+                "rigori_parati": 0
             }
         ],
         "att": [
@@ -2105,8 +2103,8 @@
             {
                 "name": "BERARDI",
                 "squadra": "SASSUOLO",
-                "mv": 5.91,
-                "fm": 6.32,
+                "mv": 5.96,
+                "fm": 6.42,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2163,15 +2161,14 @@
                 "squadra": "FROSINONE",
                 "mv": 6.62,
                 "fm": 7.54,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 3,
                 "assist": 4,
                 "gialli": 2,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Risentimento del muscolo peroneo lungo di sinistra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
+                "rigori_parati": 0
             }
         ]
     },
@@ -2180,8 +2177,8 @@
             {
                 "name": "CAPRILE",
                 "squadra": "CAGLIARI",
-                "mv": 6.21,
-                "fm": 4.83,
+                "mv": 6.2,
+                "fm": 4.7,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2252,8 +2249,8 @@
             {
                 "name": "GRAGUSIN",
                 "squadra": "FIORENTINA",
-                "mv": 5.48,
-                "fm": 5.44,
+                "mv": 5.52,
+                "fm": 5.48,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2413,7 +2410,7 @@
                 "fm": 6.13,
                 "infortunato": true,
                 "diffidato": false,
-                "nota": "Lesione muscolare di alto grado. Probabilmente non riuscirà a recuperare; tempi di recupero da definire.",
+                "nota": "Lesione di alto grado della giunzione muscolo-tendinea distale del muscolo semitendinoso della coscia destra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire.",
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
@@ -2528,15 +2525,14 @@
                 "squadra": "NAPOLI",
                 "mv": 6.19,
                 "fm": 6.19,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Lesione distrattiva di medio grado del bicipite femorale sinistro. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
+                "rigori_parati": 0
             }
         ]
     },
@@ -2560,8 +2556,8 @@
             {
                 "name": "MURIC",
                 "squadra": "SASSUOLO",
-                "mv": 6.03,
-                "fm": 4.13,
+                "mv": 6.05,
+                "fm": 4.14,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2632,8 +2628,8 @@
             {
                 "name": "DOIG",
                 "squadra": "SASSUOLO",
-                "mv": 5.75,
-                "fm": 6.0,
+                "mv": 5.69,
+                "fm": 5.92,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2662,15 +2658,14 @@
                 "squadra": "LECCE",
                 "mv": 5.77,
                 "fm": 6.27,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 2,
                 "assist": 0,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Gabriel è risulta indisponibile. Tempi di recupero da definire."
+                "rigori_parati": 0
             },
             {
                 "name": "VOJVODA",
@@ -2689,8 +2684,8 @@
             {
                 "name": "ZE PEDRP",
                 "squadra": "CAGLIARI",
-                "mv": 5.81,
-                "fm": 5.69,
+                "mv": 5.75,
+                "fm": 5.64,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2719,8 +2714,8 @@
             {
                 "name": "BUSIO",
                 "squadra": "VENEZIA",
-                "mv": 6.09,
-                "fm": 6.28,
+                "mv": 6.08,
+                "fm": 6.19,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2804,8 +2799,8 @@
             {
                 "name": "MASTANTUONO",
                 "squadra": "FIORENTINA",
-                "mv": 6.17,
-                "fm": 7.02,
+                "mv": 6.16,
+                "fm": 6.95,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -3048,22 +3043,21 @@
                 "gialli": 0,
                 "rossi": 0,
                 "rigori_parati": 0,
-                "nota": "Fastidio muscolare al quadricipite. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
+                "nota": "Lesione di basso grado al quadricipite femorale. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "OSTIGARD",
                 "squadra": "GENOA",
                 "mv": 6.15,
                 "fm": 5.98,
-                "infortunato": true,
-                "diffidato": false,
+                "infortunato": false,
+                "diffidato": true,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 4,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Problema di salute con necessità di una procedura terapeutica mininvasiva. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
+                "rigori_parati": 0
             }
         ],
         "cen": [
@@ -3100,15 +3094,14 @@
                 "squadra": "NAPOLI",
                 "mv": 6.31,
                 "fm": 7.15,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 4,
                 "assist": 1,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Affaticamento muscolare. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
+                "rigori_parati": 0
             },
             {
                 "name": "KARLSTROM",
@@ -3185,8 +3178,8 @@
             {
                 "name": "ADAMAS",
                 "squadra": "VENEZIA",
-                "mv": 5.54,
-                "fm": 6.0,
+                "mv": 5.5,
+                "fm": 5.93,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -3199,16 +3192,17 @@
             {
                 "name": "BOWIE",
                 "squadra": "SASSUOLO",
-                "mv": 5.81,
-                "fm": 6.0,
+                "mv": 5.79,
+                "fm": 6.11,
                 "infortunato": false,
                 "diffidato": false,
-                "squalificato": false,
+                "squalificato": true,
                 "gol": 1,
                 "assist": 0,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Squalificato"
             },
             {
                 "name": "DOVBYK",
@@ -3255,16 +3249,17 @@
             {
                 "name": "MENDY",
                 "squadra": "CAGLIARI",
-                "mv": 5.98,
-                "fm": 6.37,
+                "mv": 5.88,
+                "fm": 6.16,
                 "infortunato": false,
                 "diffidato": false,
-                "squalificato": false,
+                "squalificato": true,
                 "gol": 1,
                 "assist": 2,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Squalificato"
             }
         ]
     },
@@ -3401,8 +3396,8 @@
             {
                 "name": "VALDEPENAS",
                 "squadra": "FIORENTINA",
-                "mv": 5.78,
-                "fm": 6.06,
+                "mv": 5.8,
+                "fm": 6.05,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -3518,7 +3513,7 @@
                 "mv": 6.38,
                 "fm": 6.92,
                 "infortunato": false,
-                "diffidato": false,
+                "diffidato": true,
                 "squalificato": false,
                 "gol": 2,
                 "assist": 0,
@@ -3617,7 +3612,7 @@
             {
                 "name": "MALDINI",
                 "squadra": "CAGLIARI",
-                "mv": 6.13,
+                "mv": 6.14,
                 "fm": 7.25,
                 "infortunato": false,
                 "diffidato": false,
