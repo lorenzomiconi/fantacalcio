@@ -595,14 +595,15 @@
                 "squadra": "MILAN",
                 "mv": 6.85,
                 "fm": 8.77,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 5,
                 "assist": 4,
                 "gialli": 2,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Lesione del muscolo bicipite femorale della coscia sinistra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "ROMANO",
@@ -1517,7 +1518,7 @@
                 "gialli": 2,
                 "rossi": 0,
                 "rigori_parati": 0,
-                "nota": "Belghali, dunque. Tempi di recupero da definire."
+                "nota": "Trauma alla spalla destra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "COUTO",
@@ -2106,7 +2107,7 @@
                 "mv": 5.96,
                 "fm": 6.42,
                 "infortunato": false,
-                "diffidato": false,
+                "diffidato": true,
                 "squalificato": false,
                 "gol": 2,
                 "assist": 0,
@@ -2786,9 +2787,8 @@
                 "squadra": "NAPOLI",
                 "mv": 6.21,
                 "fm": 6.64,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
-                "nota": "Lesione della sindesmosi tibio-peroneale senza instabilità, associata a lesione di basso grado del LPAA della caviglia sinistra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire.",
                 "squalificato": false,
                 "gol": 1,
                 "assist": 0,
@@ -3050,14 +3050,15 @@
                 "squadra": "GENOA",
                 "mv": 6.15,
                 "fm": 5.98,
-                "infortunato": false,
-                "diffidato": true,
+                "infortunato": true,
+                "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 4,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Problema di salute con necessità di una procedura terapeutica mininvasiva. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             }
         ],
         "cen": [
@@ -3398,14 +3399,15 @@
                 "squadra": "FIORENTINA",
                 "mv": 5.8,
                 "fm": 6.05,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 1,
                 "assist": 0,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Problema muscolare al flessore della coscia destra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "ZAPPACOSTA",
