@@ -1518,7 +1518,7 @@
                 "gialli": 2,
                 "rossi": 0,
                 "rigori_parati": 0,
-                "nota": "Trauma alla spalla destra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
+                "nota": "Lussazione alla spalla destra. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "COUTO",
@@ -2105,7 +2105,7 @@
                 "name": "BERARDI",
                 "squadra": "SASSUOLO",
                 "mv": 5.96,
-                "fm": 6.42,
+                "fm": 6.38,
                 "infortunato": false,
                 "diffidato": true,
                 "squalificato": false,
@@ -2526,14 +2526,15 @@
                 "squadra": "NAPOLI",
                 "mv": 6.19,
                 "fm": 6.19,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Lesione distrattiva di medio grado del bicipite femorale sinistro. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             }
         ]
     },
@@ -2887,14 +2888,15 @@
                 "squadra": "INTER",
                 "mv": 6.81,
                 "fm": 9.08,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 6,
                 "assist": 2,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Thuram è risulta indisponibile. Tempi di recupero da definire."
             }
         ]
     },
@@ -3050,15 +3052,14 @@
                 "squadra": "GENOA",
                 "mv": 6.15,
                 "fm": 5.98,
-                "infortunato": true,
-                "diffidato": false,
+                "infortunato": false,
+                "diffidato": true,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 4,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Problema di salute con necessità di una procedura terapeutica mininvasiva. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
+                "rigori_parati": 0
             }
         ],
         "cen": [
@@ -3528,14 +3529,15 @@
                 "squadra": "INTER",
                 "mv": 6.1,
                 "fm": 6.77,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 2,
                 "assist": 2,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Zielinski è risulta indisponibile. Tempi di recupero da definire."
             }
         ],
         "att": [
