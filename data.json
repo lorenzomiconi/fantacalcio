@@ -4,8 +4,8 @@
             {
                 "name": "OKOYE",
                 "squadra": "UDINESE",
-                "mv": 6.05,
-                "fm": 4.13,
+                "mv": 6.08,
+                "fm": 4.08,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 0,
@@ -49,7 +49,7 @@
                 "name": "BRACAGLIA",
                 "squadra": "FROSINONE",
                 "mv": 5.96,
-                "fm": 6.08,
+                "fm": 6.04,
                 "gol": 1,
                 "assist": 1,
                 "gialli": 5,
@@ -439,14 +439,15 @@
                 "squadra": "ROMA",
                 "mv": 6.13,
                 "fm": 6.18,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 1,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Mancini è risulta indisponibile. Tempi di recupero da definire."
             },
             {
                 "name": "MIRANDA",
@@ -1332,8 +1333,8 @@
             {
                 "name": "ZANIOLO",
                 "squadra": "UDINESE",
-                "mv": 6.14,
-                "fm": 6.81,
+                "mv": 6.18,
+                "fm": 7.03,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1362,8 +1363,8 @@
             {
                 "name": "BOBCEK",
                 "squadra": "FROSINONE",
-                "mv": 6.55,
-                "fm": 9.15,
+                "mv": 6.38,
+                "fm": 8.54,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1494,8 +1495,8 @@
             {
                 "name": "ALABA",
                 "squadra": "UDINESE",
-                "mv": 5.83,
-                "fm": 5.83,
+                "mv": 5.75,
+                "fm": 5.75,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1903,8 +1904,8 @@
             {
                 "name": "KAMARA",
                 "squadra": "UDINESE",
-                "mv": 5.89,
-                "fm": 6.39,
+                "mv": 5.88,
+                "fm": 6.35,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1931,8 +1932,8 @@
             {
                 "name": "OYONO",
                 "squadra": "FROSINONE",
-                "mv": 6.13,
-                "fm": 6.33,
+                "mv": 6.14,
+                "fm": 6.32,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -1990,7 +1991,7 @@
                 "name": "CALò",
                 "squadra": "FROSINONE",
                 "mv": 6.45,
-                "fm": 7.63,
+                "fm": 7.62,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2060,8 +2061,8 @@
             {
                 "name": "SCHMID",
                 "squadra": "FROSINONE",
-                "mv": 6.25,
-                "fm": 6.89,
+                "mv": 6.27,
+                "fm": 7.07,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2306,8 +2307,8 @@
             {
                 "name": "SOLET",
                 "squadra": "UDINESE",
-                "mv": 5.92,
-                "fm": 5.86,
+                "mv": 5.75,
+                "fm": 5.7,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2526,15 +2527,14 @@
                 "squadra": "NAPOLI",
                 "mv": 6.19,
                 "fm": 6.19,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Lesione distrattiva di medio grado del bicipite femorale sinistro. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
+                "rigori_parati": 0
             }
         ]
     },
@@ -2672,8 +2672,8 @@
             {
                 "name": "VOJVODA",
                 "squadra": "UDINESE",
-                "mv": 5.58,
-                "fm": 5.58,
+                "mv": 5.61,
+                "fm": 5.68,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2744,8 +2744,8 @@
             {
                 "name": "EKKELENKAMP",
                 "squadra": "UDINESE",
-                "mv": 6.04,
-                "fm": 6.71,
+                "mv": 6.05,
+                "fm": 6.68,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -2832,14 +2832,15 @@
                 "squadra": "NAPOLI",
                 "mv": 5.65,
                 "fm": 5.55,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Problema muscolare. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             },
             {
                 "name": "PINAMONTI",
@@ -2888,15 +2889,14 @@
                 "squadra": "INTER",
                 "mv": 6.81,
                 "fm": 9.08,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 6,
                 "assist": 2,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Thuram è risulta indisponibile. Tempi di recupero da definire."
+                "rigori_parati": 0
             }
         ]
     },
@@ -3052,14 +3052,15 @@
                 "squadra": "GENOA",
                 "mv": 6.15,
                 "fm": 5.98,
-                "infortunato": false,
-                "diffidato": true,
+                "infortunato": true,
+                "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 4,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Problema di salute con necessità di una procedura terapeutica mininvasiva. Probabilmente non riuscirà a recuperare; tempi di recupero da definire."
             }
         ],
         "cen": [
@@ -3108,8 +3109,8 @@
             {
                 "name": "KARLSTROM",
                 "squadra": "UDINESE",
-                "mv": 5.71,
-                "fm": 5.79,
+                "mv": 5.73,
+                "fm": 5.8,
                 "infortunato": false,
                 "diffidato": true,
                 "squalificato": false,
@@ -3223,8 +3224,8 @@
             {
                 "name": "GHEDJEMIS",
                 "squadra": "FROSINONE",
-                "mv": 6.58,
-                "fm": 7.42,
+                "mv": 6.63,
+                "fm": 7.71,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -3298,8 +3299,8 @@
             {
                 "name": "PALMISANI",
                 "squadra": "FROSINONE",
-                "mv": 6.36,
-                "fm": 4.64,
+                "mv": 6.33,
+                "fm": 4.6,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
@@ -3529,15 +3530,14 @@
                 "squadra": "INTER",
                 "mv": 6.1,
                 "fm": 6.77,
-                "infortunato": true,
+                "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 2,
                 "assist": 2,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Zielinski è risulta indisponibile. Tempi di recupero da definire."
+                "rigori_parati": 0
             }
         ],
         "att": [
@@ -3573,8 +3573,8 @@
             {
                 "name": "RAIMONDO",
                 "squadra": "FROSINONE",
-                "mv": 6.39,
-                "fm": 8.43,
+                "mv": 6.35,
+                "fm": 8.23,
                 "infortunato": false,
                 "diffidato": false,
                 "squalificato": false,
