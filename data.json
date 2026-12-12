@@ -3530,14 +3530,15 @@
                 "squadra": "INTER",
                 "mv": 6.1,
                 "fm": 6.77,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 2,
                 "assist": 2,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Zielinski è risulta indisponibile. Tempi di recupero da definire."
             }
         ],
         "att": [
