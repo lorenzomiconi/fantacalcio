@@ -55,7 +55,7 @@
                 "gialli": 5,
                 "rossi": 0,
                 "infortunato": false,
-                "diffidato": true,
+                "diffidato": false,
                 "squalificato": false,
                 "rigori_parati": 0
             },
@@ -686,13 +686,12 @@
                 "fm": 6.04,
                 "infortunato": false,
                 "diffidato": false,
-                "squalificato": true,
+                "squalificato": false,
                 "gol": 1,
                 "assist": 2,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Squalificato"
+                "rigori_parati": 0
             },
             {
                 "name": "LAURIENTE'",
@@ -847,7 +846,7 @@
                 "mv": 6.12,
                 "fm": 6.42,
                 "infortunato": false,
-                "diffidato": false,
+                "diffidato": true,
                 "squalificato": false,
                 "gol": 1,
                 "assist": 0,
@@ -2608,12 +2607,13 @@
                 "fm": 6.02,
                 "infortunato": false,
                 "diffidato": false,
-                "squalificato": false,
+                "squalificato": true,
                 "gol": 1,
                 "assist": 0,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Squalificato"
             },
             {
                 "name": "DE WINTER",
@@ -3200,13 +3200,12 @@
                 "fm": 6.11,
                 "infortunato": false,
                 "diffidato": false,
-                "squalificato": true,
+                "squalificato": false,
                 "gol": 1,
                 "assist": 0,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0,
-                "nota": "Squalificato"
+                "rigori_parati": 0
             },
             {
                 "name": "DOVBYK",
@@ -3319,7 +3318,7 @@
                 "mv": 6.48,
                 "fm": 6.84,
                 "infortunato": false,
-                "diffidato": false,
+                "diffidato": true,
                 "squalificato": false,
                 "gol": 2,
                 "assist": 0,
@@ -3518,13 +3517,14 @@
                 "mv": 6.39,
                 "fm": 6.86,
                 "infortunato": false,
-                "diffidato": true,
-                "squalificato": false,
+                "diffidato": false,
+                "squalificato": true,
                 "gol": 2,
                 "assist": 0,
                 "gialli": 3,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Squalificato"
             },
             {
                 "name": "ZIELISKI",
