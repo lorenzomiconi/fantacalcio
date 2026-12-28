@@ -1537,14 +1537,15 @@
                 "squadra": "INTER",
                 "mv": 6.27,
                 "fm": 6.6,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 1,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Risentimento adduttore coscia destra. Rientro previsto per fine gennaio 2027."
             },
             {
                 "name": "MARIN",
