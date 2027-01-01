@@ -395,14 +395,15 @@
                 "squadra": "MILAN",
                 "mv": 6.0,
                 "fm": 6.0,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 0,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Problema fisico non specificato. Prognosi non ancora comunicata."
             }
         ],
         "dif": [
@@ -3588,14 +3589,15 @@
                 "squadra": "GENOA",
                 "mv": 5.9,
                 "fm": 5.85,
-                "infortunato": false,
+                "infortunato": true,
                 "diffidato": false,
                 "squalificato": false,
                 "gol": 0,
                 "assist": 0,
                 "gialli": 1,
                 "rossi": 0,
-                "rigori_parati": 0
+                "rigori_parati": 0,
+                "nota": "Problema fisico non specificato. Prognosi non ancora comunicata."
             },
             {
                 "name": "YILDIZ",
